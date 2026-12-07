@@ -82,6 +82,6 @@ This project provided practical experience in SQL-based data quality analysis, d
 
 ## Author
 
-**Siva Shakthi**
+**Siva Sakthi**
 BCA Graduate - Aspiring SQL Developer.
 
